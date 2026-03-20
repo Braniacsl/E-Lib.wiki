@@ -72,4 +72,6 @@ Miro Work
 
 Discussion Summary:
 Sorting out the differences between students and librarian stories and events
+Added Hotspots, Events, Agents and Commands
+Stephen is doing Domain storytelling
 
