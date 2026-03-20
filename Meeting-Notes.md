@@ -44,3 +44,33 @@ Everyone seemed happy but just in case we held of on submitting for the weekend
 Agenda
 Complete Assignment 2 
 
+Meeting #4
+Date: 6/03/2026
+Platform: Discord
+
+Agenda and discussion put on hold as assignment was not uploaded so we chatted about microservices and implementation and went to ask on Monday for the assignment to be uploaded
+
+Meeting #5
+Date 13/03/2026
+Platform: Discord
+Attendees: All Present
+
+Agenda
+Go through Assignment 3 and make Tickets
+
+Discussion Summary
+Tickets Created 
+Deadlines set
+Work started on Miro Board
+
+Meeting #6
+Date 20/03/2026
+
+Agenda:
+Task 2: Event Storming Session commencement
+Miro Work
+
+Discussion Summary:
+<img width="1303" height="664" alt="image" src="https://github.com/user-attachments/assets/1c56b210-0715-4917-a7bd-f0f8117dd626" />
+
+
