@@ -71,6 +71,5 @@ Task 2: Event Storming Session commencement
 Miro Work
 
 Discussion Summary:
-<img width="1303" height="664" alt="image" src="https://github.com/user-attachments/assets/1c56b210-0715-4917-a7bd-f0f8117dd626" />
-
+Sorting out the differences between students and librarian stories and events
 
