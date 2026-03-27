@@ -87,8 +87,11 @@ Discussion Summary:
 Bounded Contexts deciced and split up tickets created on Jira  
 
 User/Auth  
+
 Catalog  
+
 Loan  
+
 Notification  
 
 
