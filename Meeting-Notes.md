@@ -114,7 +114,10 @@
 
 ### Discussion Summary
 - Bounded contexts defined and assigned  
-- Jira tickets created for each context  
+- Jira tickets created for each context
+- Miro Photo retaken
+- Members happy with the split
+- Jira tickets cleared up
 
 ### Bounded Contexts
 - Identification : Ben  
