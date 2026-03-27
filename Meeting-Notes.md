@@ -84,7 +84,7 @@ Task 2: Domain stories and also Task 1: Bounded Contexts identified and split
 
 
 Discussion Summary:
-Bounded Contexts deciced and split up tickets created on Jira 
+Bounded Contexts deciced and split up tickets created on Jira  
 
 User/Auth
 Catalog
