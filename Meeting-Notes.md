@@ -117,7 +117,7 @@
 - Jira tickets created for each context  
 
 ### Bounded Contexts
-- User/Auth  
-- Catalog  
-- Loan  
-- Notification  
+- Identification : Ben  
+- Catalog  : Stephen
+- Loan  : Elliot
+- Notification  : Piotr
