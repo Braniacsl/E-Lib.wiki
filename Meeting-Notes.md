@@ -1,96 +1,123 @@
-Meeting #1 – Initial Project Planning
+# Meeting Logs
 
-Date: 14/02/2026
-Platform: Discord
-Attendees: All Members Present
+---
 
-Agenda
-Discuss project brief and requirements
-Choose project scenario
-Assign team roles
-Plan initial setup tasks
+## Meeting #1 – Initial Project Planning
 
-Discussion Summary
-Reviewed project specification and marking rubric
-Agreed to develop an E-Library Management System
-Discussed core system features and scope
-Decided to keep system simple and scalable to meet requirements without overcomplication
+**Date:** 14/02/2026  
+**Platform:** Discord  
+**Attendees:** All Members Present  
 
-Meeting #2
-Date: 20/02/2026
-Platform: Discord
-Attendees: All Members Present
+### Agenda
+- Discuss project brief and requirements  
+- Choose project scenario  
+- Assign team roles  
+- Plan initial setup tasks  
 
-Agenda
-Discuss Assignment 2
-Assign team roles
-Some Initial Jira setup
+### Discussion Summary
+- Reviewed project specification and marking rubric  
+- Agreed to develop an E-Library Management System  
+- Discussed core system features and scope  
+- Decided to keep the system simple and scalable to meet requirements  
 
-Discussion Summary
-Further discussion about team roles
-UML diagram looked over
-Process Diagram discussed 
-Jira tickets created
+---
 
-Meeting #3
-Date 27/02/2026
-In person meeting at Lab
-Attendees: All members present
+## Meeting #2
 
-Discussion Summary
-We discussed the Diagrams
-Everyone seemed happy but just in case we held of on submitting for the weekend
+**Date:** 20/02/2026  
+**Platform:** Discord  
+**Attendees:** All Members Present  
 
-Agenda
-Complete Assignment 2 
+### Agenda
+- Discuss Assignment 2  
+- Assign team roles  
+- Initial Jira setup  
 
-Meeting #4
-Date: 6/03/2026
-Platform: Discord
+### Discussion Summary
+- Further discussion about team roles  
+- UML diagram reviewed  
+- Process diagram discussed  
+- Jira tickets created  
 
-Agenda and discussion put on hold as assignment was not uploaded so we chatted about microservices and implementation and went to ask on Monday for the assignment to be uploaded
+---
 
-Meeting #5
-Date 13/03/2026
-Platform: Discord
-Attendees: All Present
+## Meeting #3
 
-Agenda
-Go through Assignment 3 and make Tickets
+**Date:** 27/02/2026  
+**Platform:** In-person (Lab)  
+**Attendees:** All Members Present  
 
-Discussion Summary
-Tickets Created 
-Deadlines set
-Work started on Miro Board
+### Agenda
+- Complete Assignment 2  
 
-Meeting #6
-Date 20/03/2026
+### Discussion Summary
+- Diagrams were reviewed  
+- Team agreed on progress  
+- Decision made to delay submission until the weekend for final checks  
 
-Agenda:
-Task 2: Event Storming Session commencement
-Miro Work
+---
 
-Discussion Summary:
-Sorting out the differences between students and librarian stories and events
-Added Hotspots, Events, Agents and Commands
-Stephen is doing Domain storytelling
+## Meeting #4
 
-Meeting #7
-Date 27/03/2026
-Platform: In person (GL2-010)
+**Date:** 06/03/2026  
+**Platform:** Discord  
 
-Agenda:
-Task 2: Domain stories and also Task 1: Bounded Contexts identified and split
+### Agenda
+- (On hold – Assignment not yet uploaded)  
 
-Discussion Summary:
-Bounded Contexts decided and split up tickets created on Jira
+### Discussion Summary
+- Discussed microservices and implementation concepts  
+- Agreed to follow up regarding assignment release  
 
-User/Auth  
+---
 
-Catalog  
+## Meeting #5
 
-Loan  
+**Date:** 13/03/2026  
+**Platform:** Discord  
+**Attendees:** All Members Present  
 
-Notification  
+### Agenda
+- Review Assignment 3  
+- Create Jira tickets  
 
+### Discussion Summary
+- Jira tickets created  
+- Deadlines established  
+- Work initiated on Miro board  
 
+---
+
+## Meeting #6
+
+**Date:** 20/03/2026  
+
+### Agenda
+- Task 2: Event Storming Session  
+- Continue Miro board work  
+
+### Discussion Summary
+- Differentiated student and librarian workflows  
+- Added hotspots, events, actors, and commands  
+- Stephen assigned to Domain Storytelling  
+
+---
+
+## Meeting #7
+
+**Date:** 27/03/2026  
+**Platform:** In-person (GL2-010)  
+
+### Agenda
+- Task 2: Domain Storytelling  
+- Task 1: Identify and assign Bounded Contexts  
+
+### Discussion Summary
+- Bounded contexts defined and assigned  
+- Jira tickets created for each context  
+
+### Bounded Contexts
+- User/Auth  
+- Catalog  
+- Loan  
+- Notification  
