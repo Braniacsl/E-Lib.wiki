@@ -132,8 +132,8 @@
 **Platform:** Discord 
 
 ### Agenda
--Task 3 work
--Task 1 Models worked on
+- Task 3 work
+- Task 1 Models worked on
 
 ### Discussion Summary
 - Chatted about how everyone is feeling about the progress
