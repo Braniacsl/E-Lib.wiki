@@ -136,7 +136,7 @@
 -Task 1 Models worked on
 
 ### Discussion Summary
--Chatted about how everyone is feeling about the progress
--Document created and files added
--Markdown files created for all user contexts 
--Shared despair about deadline
+- Chatted about how everyone is feeling about the progress
+- Document created and files added
+- Markdown files created for all user contexts 
+- Shared despair about deadline
