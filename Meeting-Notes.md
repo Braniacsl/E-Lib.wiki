@@ -140,3 +140,4 @@
 - Document created and files added
 - Markdown files created for all user contexts 
 - Shared despair about deadline
+- Docker fixed :)
