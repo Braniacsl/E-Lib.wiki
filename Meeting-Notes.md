@@ -124,3 +124,19 @@
 - Catalog  : Stephen
 - Loan  : Elliot
 - Notification  : Piotr
+
+---
+## Meeting #8
+
+**Date:** 03/04/2026  
+**Platform:** Discord 
+
+### Agenda
+-Task 3 work
+-Task 1 Models worked on
+
+### Discussion Summary
+-Chatted about how everyone is feeling about the progress
+-Document created and files added
+-Markdown files created for all user contexts 
+-Shared despair about deadline
