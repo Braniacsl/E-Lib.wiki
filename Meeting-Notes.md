@@ -141,3 +141,18 @@
 - Markdown files created for all user contexts 
 - Shared despair about deadline
 - Docker fixed :)
+
+## Meeting #9
+
+**Date:** 10/04/2026  
+**Platform:** Discord 
+
+### Agenda
+- Task 3 work continued
+
+### Discussion Summary
+- Chatted about how everyone is feeling about the progress
+- Task 1 content compiled 
+- Ben made fantastic docs for us [Thanks Ben :)] 
+- Shared despair about deadline (again)
+- Docker broken :(
