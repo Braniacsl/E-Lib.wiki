@@ -142,6 +142,8 @@
 - Shared despair about deadline
 - Docker fixed :)
 
+---
+
 ## Meeting #9
 
 **Date:** 10/04/2026  
@@ -156,6 +158,8 @@
 - Ben made fantastic docs for us [Thanks Ben :)] 
 - Shared despair about deadline (again)
 - Docker broken :(
+
+---
 
 ## Meeting #10 (The big 1 0 )
 
