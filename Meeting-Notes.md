@@ -172,4 +172,4 @@ Assignment 4 discussion
 ### Discussion Summary
 - Had a look over the template
 - Made a shared doc for us to work on
-- Contacted TA to get group 20's details
+- Contacted TA to get group details that we need to review
