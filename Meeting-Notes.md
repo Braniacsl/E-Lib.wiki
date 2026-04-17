@@ -156,3 +156,16 @@
 - Ben made fantastic docs for us [Thanks Ben :)] 
 - Shared despair about deadline (again)
 - Docker broken :(
+
+## Meeting #10 (The big 1 0 )
+
+**Date:** 17/04/2026  
+**Platform:** Discord 
+
+### Agenda
+Assignment 4 discussion
+
+### Discussion Summary
+- Had a look over the template
+- Made a shared doc for us to work on
+- Contacted TA to get group 20's details
