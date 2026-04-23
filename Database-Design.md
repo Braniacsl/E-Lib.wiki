@@ -57,4 +57,41 @@ Each core service has its own database:
 ### Example Entity: Notification
 
 
+### Design Notes
+
+- Stores notification history if required  
+- Triggered by events from other services  
+
+## Schema Management
+
+Database schemas are managed using Flyway.
+
+Benefits:
+- version-controlled migrations  
+- consistent database setup  
+- easier updates and rollbacks  
+- support for seeding initial data  
+
+## Relationships Across Services
+
+There are no cross-database foreign keys.
+
+Instead:
+- Borrowing stores bookId and userId  
+- Data is retrieved through APIs or events  
+
+## Benefits
+
+- clear separation of concerns  
+- independent service ownership  
+- improved scalability  
+- alignment with DDD principles  
+
+## Trade-offs
+
+- more complex cross-service queries  
+- eventual consistency required  
+- increased infrastructure complexity  
+
+
 
