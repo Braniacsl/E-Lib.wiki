@@ -173,3 +173,16 @@ Assignment 4 discussion
 - Had a look over the template
 - Made a shared doc for us to work on
 - Contacted TA to get group details that we need to review
+
+## Meeting #11 
+
+**Date:** 24/04/2026  
+**Platform:** Discord 
+
+### Agenda
+We spin the wheel of fate
+
+### Discussion Summary
+- Used a highly sophisticated method for blind picking how to split the work
+- Used 2 highly sophisticated methods for true random
+- wheel was rigged
