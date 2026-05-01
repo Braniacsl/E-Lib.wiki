@@ -188,3 +188,21 @@ We spin the wheel of fate
 - Used a highly sophisticated method for blind picking how to split the work
 - Used 2 highly sophisticated methods for true random
 - wheel was rigged
+
+---
+
+## Meeting #12
+
+**Date:** 1/05/2026  
+**Platform:** Discord 
+
+### Agenda
+Await the next assignment
+
+### Discussion Summary
+- Short meeting today
+- just had a short chat about plans for documentation and deployment
+- Keeping an eye out for assignment submission and template
+
+
+
